@@ -1,0 +1,285 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #222
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 18px;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .06)
+}
+
+h1 {
+    margin-top: 0
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px
+}
+
+/* Layout */
+.layout {
+    display: flex;
+    gap: 18px;
+}
+
+.sidebar {
+    width: 280px;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.sidebar h2 {
+    margin-top: 0
+}
+
+.hint {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: -6px;
+    margin-bottom: 10px;
+}
+
+.device-card {
+    background: #fafafa;
+    border: 1px solid #e6e6e6;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 10px;
+}
+
+.device-meta {
+    font-size: 0.9rem;
+    color: #333;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.asset-row {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.asset-code {
+    display: inline-block;
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: bottom;
+}
+
+.device-actions button {
+    margin-left: 6px
+}
+
+.device-actions {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.sidebar-controls {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 2000
+}
+
+.modal.hidden {
+    display: none
+}
+
+.modal-content {
+    background: #fff;
+    padding: 18px;
+    border-radius: 8px;
+    width: 820px;
+    max-width: calc(100% - 40px);
+    position: relative
+}
+
+.modal-close {
+    position: absolute;
+    right: 8px;
+    top: 6px;
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+}
+
+.modal-footer {
+    margin-top: 12px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.status-list {
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.remote-controls {
+    margin-top: 12px;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.remote-controls h4 {
+    margin: 0 0 10px;
+}
+
+#modal-control-result {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #333;
+}
+
+/* edit page specific */
+.edit-container h2 {
+    margin-top: 0
+}
+
+.cw-box {
+    margin-bottom: 12px
+}
+
+.grid div {
+    background: #f0f4ff;
+    padding: 12px;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 1.1rem
+}
+
+.phase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.phase .label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin-bottom: 6px;
+    color: #000;
+}
+
+.phase .value {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #000;
+}
+
+.phase .unit {
+    font-size: 0.9rem;
+    margin-left: 6px;
+    opacity: 0.95;
+    color: #000;
+}
+
+.phase-a {
+    background: #ff0000;
+}
+
+.phase-b {
+    background: #00ff00;
+}
+
+.phase-c {
+    background: #0000ff;
+}
+
+.value--missing {
+    opacity: 0.6;
+}
+
+.residual-box {
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
+    padding: 12px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.residual-box .label {
+    color: #000;
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+}
+
+.residual-box .value {
+    color: #000;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+label {
+    margin-right: 8px
+}
+
+button {
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: 1px solid #2b6cdf;
+    background: #2b6cdf;
+    color: #fff;
+    cursor: pointer
+}
+
+button:disabled {
+    opacity: .6
+}
+
+pre {
+    background: #222;
+    color: #0f0;
+    padding: 12px;
+    border-radius: 4px;
+    overflow: auto
+}

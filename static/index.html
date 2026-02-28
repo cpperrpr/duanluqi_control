@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>三相监控与控制</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container layout">
+        <aside class="sidebar">
+            <h2>扫描设备</h2>
+            <p class="hint">扫描到可通讯设备后，可点击 👁️ 查看详情或点击编辑进入控制字页面。</p>
+            <div id="devices-list">请先点击“开始扫描设备”</div>
+            <div class="sidebar-controls">
+                <button id="scan-devices">开始扫描设备</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <h1>剩余电流断路器远程控制工具</h1>
+            <!-- <p>当前页面不展示实时电压/电流信息。请先扫描设备，再通过设备卡片上的按钮进行查看或编辑。</p> -->
+        </main>
+    </div>
+
+    <!-- Device detail modal -->
+    <!-- Scan results modal -->
+    <div id="scan-modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close" id="scan-modal-close">×</button>
+            <h3>扫描结果</h3>
+            <div id="scan-results">
+                <!-- populated dynamically: radio list of devices -->
+            </div>
+            <div style="margin-top:12px;text-align:right;">
+                <button id="start-polling">开始轮询</button>
+                <button id="cancel-scan">取消</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="device-modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">×</button>
+            <h3 id="modal-title">设备详情</h3>
+            <div class="detail-grid">
+                <div>
+                    <h4>电压 (V)</h4>
+                    <div class="grid">
+                        <div class="phase phase-a">
+                            <div class="label">A相</div>
+                            <div class="value"><span id="mvA">--</span><span class="unit">V</span></div>
+                        </div>
+                        <div class="phase phase-b">
+                            <div class="label">B相</div>
+                            <div class="value"><span id="mvB">--</span><span class="unit">V</span></div>
+                        </div>
+                        <div class="phase phase-c">
+                            <div class="label">C相</div>
+                            <div class="value"><span id="mvC">--</span><span class="unit">V</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4>电流 (A)</h4>
+                    <div class="grid">
+                        <div class="phase phase-a">
+                            <div class="label">A相</div>
+                            <div class="value"><span id="miA">--</span><span class="unit">A</span></div>
+                        </div>
+                        <div class="phase phase-b">
+                            <div class="label">B相</div>
+                            <div class="value"><span id="miB">--</span><span class="unit">A</span></div>
+                        </div>
+                        <div class="phase phase-c">
+                            <div class="label">C相</div>
+                            <div class="value"><span id="miC">--</span><span class="unit">A</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4>剩余电流 (mA)</h4>
+                    <div class="residual-box">
+                        <div class="value"><span id="mresidual">--</span><span class="unit">mA</span></div>
+                    </div>
+                </div>
+                <div>
+                    <h4>状态字1信息</h4>
+                    <div class="status-list">
+                        <div><strong>告警状态：</strong><span id="s-alarm">--</span></div>
+                        <div><strong>闸位状态：</strong><span id="s-gate">--</span></div>
+                        <div><strong>跳闸/告警原因：</strong><span id="s-fault">--</span></div>
+                    </div>
+                    <pre id="mstatus">--</pre>
+                </div>
+            </div>
+
+            <div class="remote-controls">
+                <h4>远程控制</h4>
+                <label>预约时间(分钟): <input id="modal-minutes" value="0" type="number" min="0" max="99"></label>
+                <button id="modal-trip">预约分闸</button>
+                <button id="modal-close-control">预约合闸</button>
+                <button id="modal-refresh">刷新实时信息</button>
+                <div id="modal-control-result"></div>
+            </div>
+
+            <div class="modal-footer">
+                <button id="modal-edit">编辑控制字</button>
+                <button id="modal-close-btn">关闭页面</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

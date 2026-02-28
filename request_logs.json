@@ -1,0 +1,44 @@
+ * Debugger is active!
+ * Debugger PIN: 128-533-528
+127.0.0.1 - - [27/Feb/2026 15:02:55] "[36mGET / HTTP/1.1[0m" 304 -
+127.0.0.1 - - [27/Feb/2026 15:02:55] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [27/Feb/2026 15:02:55] "[36mGET /app.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [27/Feb/2026 15:02:56] "[36mGET / HTTP/1.1[0m" 304 -
+127.0.0.1 - - [27/Feb/2026 15:02:56] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [27/Feb/2026 15:02:56] "[36mGET /app.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [27/Feb/2026 15:06:20] "GET /api/devices HTTP/1.1" 200 -
+127.0.0.1 - - [27/Feb/2026 15:06:46] "GET /api/devices HTTP/1.1" 200 -
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.245:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 128-533-528
+127.0.0.1 - - [27/Feb/2026 15:07:17] "[36mGET / HTTP/1.1[0m" 304 -
+127.0.0.1 - - [27/Feb/2026 15:07:17] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [27/Feb/2026 15:07:17] "[36mGET /app.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [27/Feb/2026 15:07:55] "GET /api/devices HTTP/1.1" 200 -
+ * Detected change in 'D:\\Desktop\\web_control\\server.py', reloading
+ * Restarting with stat
+ * Restarting with stat
+ * Restarting with stat
+ * Restarting with stat
+2026-02-27 15:43:11,750  * Debugger is active!
+2026-02-27 15:43:11,771  * Debugger PIN: 128-533-528
+2026-02-27 15:43:20,672  * Detected change in 'D:\\Desktop\\web_control\\server.py', reloading
+ * Restarting with stat
+2026-02-27 15:43:24,791  * Debugger is active!
+2026-02-27 15:43:24,815  * Debugger PIN: 128-533-528
+2026-02-27 15:44:00,796  * Detected change in 'D:\\Desktop\\web_control\\server.py', reloading
+ * Restarting with stat
+2026-02-27 15:44:04,357  * Debugger is active!
+2026-02-27 15:44:04,378  * Debugger PIN: 128-533-528
+2026-02-27 15:44:09,759 127.0.0.1 - - [27/Feb/2026 15:44:09] "[36mGET / HTTP/1.1[0m" 304 -
+2026-02-27 15:44:09,790 127.0.0.1 - - [27/Feb/2026 15:44:09] "[36mGET /styles.css HTTP/1.1[0m" 304 -
+2026-02-27 15:44:09,799 127.0.0.1 - - [27/Feb/2026 15:44:09] "[36mGET /app.js HTTP/1.1[0m" 304 -
+2026-02-27 15:44:34,450 127.0.0.1 - - [27/Feb/2026 15:44:34] "GET /api/devices HTTP/1.1" 200 -
+2026-02-27 15:45:04,980 127.0.0.1 - - [27/Feb/2026 15:45:04] "GET /api/devices HTTP/1.1" 200 -
+2026-02-27 15:45:22,236  * Detected change in 'D:\\Desktop\\web_control\\server.py', reloading
+ * Restarting with stat
